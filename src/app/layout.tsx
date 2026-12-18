@@ -18,7 +18,8 @@ const description =
   "Heron checks your website every 30 seconds. If a page stops loading, you get one clear email or text, and an all-clear when it is fixed.";
 
 const siteUrl =
-  process.env.RENDER_EXTERNAL_URL ?? "https://heron-uptime.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  "https://crxsh1280.github.io/heron-uptime";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
