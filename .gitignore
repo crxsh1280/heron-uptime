@@ -38,6 +38,7 @@ yarn-error.log*
 vendor/
 /*.png
 cache/
+/public/og.png
 
 # typescript
 *.tsbuildinfo
